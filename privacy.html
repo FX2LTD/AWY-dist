@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AWY — Privacy Policy</title>
+<meta name="description" content="Privacy policy for AWY, the personal assistant app by FX2.">
+<link rel="canonical" href="https://fx2ltd.github.io/AWY-dist/privacy.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""> AWY</a>
+    <div class="controls">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="it" aria-pressed="false">IT</button>
+      <button type="button" data-cycle-theme>Theme: auto</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap doc">
+<article lang="en">
+  <h1>AWY — Privacy Policy</h1>
+  <p class="sub">Last updated: 7 December 2026 · applies to AWY 0.4 and later</p>
+  <p class="note draft">Draft, under review. It describes the app as it works today and will be updated before AWY is offered on Google Play.</p>
+
+  <p>AWY (&ldquo;the app&rdquo;) is a personal assistant app published by FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). The short version: <strong>AWY is built to keep your life on your phone.</strong> What you tell it is stored on your device, encrypted. It is sent to an AI provider only when you have turned that provider on, and never when you use Private mode. We do not run analytics, there are no ads, and we never sell your data.</p>
+
+  <h2>Who is responsible</h2>
+  <p>FX2 Information Services Limited, a company registered in England &amp; Wales, is the controller of the limited data described below. Contact: <strong>info@fx2.it</strong>.</p>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li><strong>Your setup answers</strong>: language, your name, the name you gave the assistant, appearance.</li>
+    <li><strong>Conversations and memories</strong>: what you type and what AWY answers, and facts AWY remembers for you.</li>
+    <li><strong>Connection details</strong>: the proxy address and the install token the app received when you connected it, and your consent choices.</li>
+  </ul>
+  <p>All of this is kept in an <strong>encrypted database on your device</strong>. Its key is protected by the phone's secure hardware (Android Keystore) and never leaves the phone. App backup is turned off, so this data is not copied to cloud backups. Uninstalling AWY deletes it permanently.</p>
+
+  <h2>When something leaves your phone</h2>
+  <ul>
+    <li><strong>Answers from Claude (only if you turn it on).</strong> When you have connected AWY and agreed to use Claude, the messages you send outside Private mode, together with the recent conversation and your setup answers (your name, the assistant's name and your language) needed to answer, are sent to <strong>Anthropic</strong>, the provider of Claude, through FX2's proxy. Anthropic processes them to produce the answer under its own commercial terms and privacy policy. With <strong>Private mode</strong> on, a message is never sent to Claude.</li>
+    <li><strong>FX2's proxy.</strong> The proxy is a small service we run on Cloudflare. It holds the Anthropic API key so that no key is stored in the app. It checks your install token, counts how many requests your install makes per day, and passes the request on. It <strong>does not store or log the content</strong> of your messages. It keeps a random <strong>install identifier</strong> with a daily request counter (deleted automatically after two days), and records the identifier and the result of each request (for example &ldquo;succeeded&rdquo;) in short-lived service logs. Cloudflare processes connection data such as your IP address to deliver the service.</li>
+    <li><strong>Connecting (enrolment).</strong> When you connect AWY, it sends the random install identifier and the enrolment code you entered to the proxy, which answers with an install token.</li>
+    <li><strong>Update checks (downloaded version only).</strong> The version you install from our website checks GitHub for new versions and downloads them from GitHub. GitHub receives normal connection data (such as your IP address) under its own privacy policy. No personal data is sent. The Google Play version gets updates from Google Play instead.</li>
+    <li><strong>QR code scanning.</strong> If you choose to scan a setup QR code, the scan is performed by Google Play services' code scanner on your phone; AWY receives only the decoded link. Google Play services operates under Google's own terms.</li>
+    <li><strong>Error reports, only when you share them.</strong> AWY keeps a log of crashes and errors on your phone, never your messages. It leaves the phone only if you tap &ldquo;Share error log&rdquo; and choose where to send it (for example, by email to us).</li>
+  </ul>
+
+  <h2>What we do <em>not</em> do</h2>
+  <ul>
+    <li><strong>No analytics, advertising or tracking</strong> software in the app.</li>
+    <li><strong>No accounts.</strong> No sign-up and no profile on our side.</li>
+    <li><strong>No selling or sharing</strong> of personal data for anyone's own purposes. The only third parties involved are the ones described above.</li>
+    <li><strong>No access to your conversations.</strong> We cannot read what is stored on your phone, and the proxy does not keep message content.</li>
+  </ul>
+
+  <h2>Legal bases (UK / EEA)</h2>
+  <p>We process the install identifier, request counts and service logs to provide and protect the service you asked for (performance of a contract and our legitimate interest in preventing abuse). Messages are sent to Anthropic only on the basis of your consent, which you can withdraw at any time by turning Claude off in Settings or using Private mode.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li>Use <strong>Private mode</strong>, or leave Claude off, to keep everything on the phone.</li>
+    <li>Turn Claude off, or &ldquo;Forget enrolment&rdquo;, in Settings at any time.</li>
+    <li>Uninstall the app to delete all data on your phone.</li>
+    <li>You can ask us about, or for deletion of, any data we hold about your install (in practice only the install identifier and its counters): write to <strong>info@fx2.it</strong>. You also have the right to complain to a data-protection authority, such as the UK ICO or the authority in your country.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>AWY is a general-purpose assistant and is not directed at children.</p>
+
+  <h2>Features to come</h2>
+  <p>Planned features such as voice, location (&ldquo;remember where I parked&rdquo;), reminders and messaging will be described here <strong>before</strong> they are released, and each will ask for your permission when first needed.</p>
+
+  <h2>Changes</h2>
+  <p>We will update this policy as the app changes. The date above shows the current version.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or your data: <strong>info@fx2.it</strong></p>
+</article>
+
+<article lang="it">
+  <h1>AWY — Informativa sulla privacy</h1>
+  <p class="sub">Ultimo aggiornamento: 7 dicembre 2026 · valida per AWY 0.4 e successive</p>
+  <p class="note draft">Bozza in revisione. Descrive l'app come funziona oggi e sarà aggiornata prima che AWY sia offerta su Google Play. In caso di differenze, prevale la versione inglese.</p>
+
+  <p>AWY (&ldquo;l'app&rdquo;) è un'app di assistenza personale pubblicata da FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;noi&rdquo;). In breve: <strong>AWY è pensata per tenere la tua vita sul tuo telefono.</strong> Ciò che le dici è memorizzato sul dispositivo, cifrato. Viene inviato a un fornitore di IA solo se hai attivato quel fornitore, e mai quando usi la modalità privata. Non usiamo strumenti di analisi, non ci sono pubblicità e non vendiamo mai i tuoi dati.</p>
+
+  <h2>Chi è responsabile</h2>
+  <p>FX2 Information Services Limited, società registrata in Inghilterra e Galles, è titolare del trattamento dei pochi dati descritti qui sotto. Contatto: <strong>info@fx2.it</strong>.</p>
+
+  <h2>Cosa resta sul telefono</h2>
+  <ul>
+    <li><strong>Le tue risposte alla configurazione</strong>: lingua, il tuo nome, il nome che hai dato all'assistente, l'aspetto.</li>
+    <li><strong>Conversazioni e ricordi</strong>: ciò che scrivi, ciò che AWY risponde e le cose che AWY ricorda per te.</li>
+    <li><strong>Dati di collegamento</strong>: l'indirizzo del proxy, il token di installazione ricevuto al collegamento e le tue scelte di consenso.</li>
+  </ul>
+  <p>Tutto questo è conservato in un <strong>database cifrato sul dispositivo</strong>. La sua chiave è protetta dall'hardware sicuro del telefono (Android Keystore) e non lascia mai il telefono. Il backup dell'app è disattivato, quindi questi dati non vengono copiati nei backup cloud. Disinstallando AWY vengono eliminati definitivamente.</p>
+
+  <h2>Quando qualcosa lascia il telefono</h2>
+  <ul>
+    <li><strong>Risposte di Claude (solo se lo attivi).</strong> Quando hai collegato AWY e accettato di usare Claude, i messaggi che invii fuori dalla modalità privata, insieme alla conversazione recente e alle tue risposte alla configurazione (il tuo nome, il nome dell'assistente e la lingua) necessarie per rispondere, vengono inviati ad <strong>Anthropic</strong>, il fornitore di Claude, tramite il proxy di FX2. Anthropic li elabora per produrre la risposta secondo i propri termini commerciali e la propria informativa sulla privacy. Con la <strong>modalità privata</strong> attiva, un messaggio non viene mai inviato a Claude.</li>
+    <li><strong>Il proxy di FX2.</strong> Il proxy è un piccolo servizio che gestiamo su Cloudflare. Custodisce la chiave API di Anthropic, così nessuna chiave è memorizzata nell'app. Verifica il tuo token di installazione, conta quante richieste fa la tua installazione ogni giorno e inoltra la richiesta. <strong>Non conserva né registra il contenuto</strong> dei tuoi messaggi. Conserva un <strong>identificatore di installazione</strong> casuale con un contatore giornaliero delle richieste (eliminato automaticamente dopo due giorni) e registra l'identificatore e l'esito di ogni richiesta (per esempio &ldquo;riuscita&rdquo;) in registri di servizio di breve durata. Cloudflare tratta dati di connessione come il tuo indirizzo IP per fornire il servizio.</li>
+    <li><strong>Collegamento (registrazione).</strong> Quando colleghi AWY, l'app invia al proxy l'identificatore di installazione casuale e il codice di registrazione che hai inserito; il proxy risponde con un token di installazione.</li>
+    <li><strong>Controllo aggiornamenti (solo versione scaricata).</strong> La versione installata dal nostro sito controlla su GitHub se ci sono nuove versioni e le scarica da GitHub. GitHub riceve i normali dati di connessione (come il tuo indirizzo IP) secondo la propria informativa. Non vengono inviati dati personali. La versione di Google Play riceve gli aggiornamenti da Google Play.</li>
+    <li><strong>Scansione di codici QR.</strong> Se scegli di scansionare un codice QR di configurazione, la scansione è eseguita sul telefono dallo scanner di Google Play Services; AWY riceve solo il link decodificato. Google Play Services opera secondo i termini di Google.</li>
+    <li><strong>Segnalazioni di errore, solo se le condividi.</strong> AWY tiene sul telefono un registro di arresti ed errori, mai i tuoi messaggi. Esce dal telefono solo se tocchi &ldquo;Condividi registro errori&rdquo; e scegli dove inviarlo (per esempio, a noi via email).</li>
+  </ul>
+
+  <h2>Cosa <em>non</em> facciamo</h2>
+  <ul>
+    <li><strong>Nessun software di analisi, pubblicità o tracciamento</strong> nell'app.</li>
+    <li><strong>Nessun account.</strong> Nessuna registrazione e nessun profilo da parte nostra.</li>
+    <li><strong>Nessuna vendita o condivisione</strong> di dati personali per scopi altrui. Le uniche terze parti coinvolte sono quelle descritte sopra.</li>
+    <li><strong>Nessun accesso alle tue conversazioni.</strong> Non possiamo leggere ciò che è memorizzato sul tuo telefono e il proxy non conserva il contenuto dei messaggi.</li>
+  </ul>
+
+  <h2>Basi giuridiche (Regno Unito / SEE)</h2>
+  <p>Trattiamo l'identificatore di installazione, i conteggi delle richieste e i registri di servizio per fornire e proteggere il servizio che hai richiesto (esecuzione di un contratto e nostro legittimo interesse a prevenire abusi). I messaggi vengono inviati ad Anthropic solo sulla base del tuo consenso, che puoi revocare in qualsiasi momento disattivando Claude nelle Impostazioni o usando la modalità privata.</p>
+
+  <h2>Le tue scelte e i tuoi diritti</h2>
+  <ul>
+    <li>Usa la <strong>modalità privata</strong>, o lascia Claude disattivato, per tenere tutto sul telefono.</li>
+    <li>Disattiva Claude, o usa &ldquo;Annulla registrazione&rdquo;, nelle Impostazioni quando vuoi.</li>
+    <li>Disinstalla l'app per eliminare tutti i dati sul telefono.</li>
+    <li>Puoi chiederci informazioni sui dati che conserviamo sulla tua installazione, o chiederne la cancellazione (in pratica solo l'identificatore di installazione e i suoi contatori), scrivendo a <strong>info@fx2.it</strong>. Hai anche il diritto di presentare reclamo a un'autorità per la protezione dei dati, come l'ICO nel Regno Unito o il Garante per la protezione dei dati personali in Italia.</li>
+  </ul>
+
+  <h2>Minori</h2>
+  <p>AWY è un assistente di uso generale e non è rivolta ai minori.</p>
+
+  <h2>Funzioni in arrivo</h2>
+  <p>Le funzioni previste, come voce, posizione (&ldquo;ricorda dove ho parcheggiato&rdquo;), promemoria e messaggi, saranno descritte qui <strong>prima</strong> del rilascio, e ognuna chiederà il tuo permesso la prima volta che serve.</p>
+
+  <h2>Modifiche</h2>
+  <p>Aggiorneremo questa informativa man mano che l'app cambia. La data in alto indica la versione corrente.</p>
+
+  <h2>Contatti</h2>
+  <p>Domande su questa informativa o sui tuoi dati: <strong>info@fx2.it</strong></p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="terms.html"><span lang="en">Terms</span><span lang="it">Termini</span></a>
+      <a href="requirements.html"><span lang="en">Requirements</span><span lang="it">Requisiti</span></a>
+      <a href="mailto:info@fx2.it">info@fx2.it</a>
+    </div>
+    <p lang="en">AWY is a product of FX2 Information Services Limited. This page is the app's privacy policy.</p>
+    <p lang="it">AWY è un prodotto di FX2 Information Services Limited. Questa pagina è l'informativa sulla privacy dell'app.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
