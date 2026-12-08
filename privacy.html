@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -27,10 +27,10 @@
 <main class="wrap doc">
 <article lang="en">
   <h1>AWY — Privacy Policy</h1>
-  <p class="sub">Last updated: 7 December 2026 · applies to AWY 0.4 and later</p>
+  <p class="sub">Last updated: 8 December 2026 · applies to AWY 0.9 and later</p>
   <p class="note draft">Draft, under review. It describes the app as it works today and will be updated before AWY is offered on Google Play.</p>
 
-  <p>AWY (&ldquo;the app&rdquo;) is a personal assistant app published by FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). The short version: <strong>AWY is built to keep your life on your phone.</strong> What you tell it is stored on your device, encrypted. It is sent to an AI provider only when you have turned that provider on, and never when you use Private mode. We do not run analytics, there are no ads, and we never sell your data.</p>
+  <p>AWY (&ldquo;the app&rdquo;) is a personal assistant app published by FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). The short version: <strong>AWY is built to keep your life on your phone.</strong> What you tell it is stored on your device, encrypted. It is sent to an AI provider only when you have turned that provider on. We do not run analytics, there are no ads, and we never sell your data.</p>
 
   <h2>Who is responsible</h2>
   <p>FX2 Information Services Limited, a company registered in England &amp; Wales, is the controller of the limited data described below. Contact: <strong>info@fx2.it</strong>.</p>
@@ -45,7 +45,7 @@
 
   <h2>When something leaves your phone</h2>
   <ul>
-    <li><strong>Answers from Claude (only if you turn it on).</strong> When you have connected AWY and agreed to use Claude, the messages you send outside Private mode, together with the recent conversation and your setup answers (your name, the assistant's name and your language) needed to answer, are sent to <strong>Anthropic</strong>, the provider of Claude, through FX2's proxy. Anthropic processes them to produce the answer under its own commercial terms and privacy policy. With <strong>Private mode</strong> on, a message is never sent to Claude.</li>
+    <li><strong>Answers from Claude (only if you turn it on).</strong> When you have connected AWY and agreed to use Claude, the messages you send, together with the recent conversation and your setup answers (your name, the assistant's name and your language) needed to answer, are sent to <strong>Anthropic</strong>, the provider of Claude, through FX2's proxy. Anthropic processes them to produce the answer under its own commercial terms and privacy policy. With Claude turned off in Settings, nothing is sent to it.</li>
     <li><strong>FX2's proxy.</strong> The proxy is a small service we run on Cloudflare. It holds the Anthropic API key so that no key is stored in the app. It checks your install token, counts how many requests your install makes per day, and passes the request on. It <strong>does not store or log the content</strong> of your messages. It keeps a random <strong>install identifier</strong> with a daily request counter (deleted automatically after two days), and records the identifier and the result of each request (for example &ldquo;succeeded&rdquo;) in short-lived service logs. Cloudflare processes connection data such as your IP address to deliver the service.</li>
     <li><strong>Connecting (enrolment).</strong> When you connect AWY, it sends the random install identifier and the enrolment code you entered to the proxy, which answers with an install token.</li>
     <li><strong>Update checks (downloaded version only).</strong> The version you install from our website checks GitHub for new versions and downloads them from GitHub. GitHub receives normal connection data (such as your IP address) under its own privacy policy. No personal data is sent. The Google Play version gets updates from Google Play instead.</li>
@@ -62,11 +62,11 @@
   </ul>
 
   <h2>Legal bases (UK / EEA)</h2>
-  <p>We process the install identifier, request counts and service logs to provide and protect the service you asked for (performance of a contract and our legitimate interest in preventing abuse). Messages are sent to Anthropic only on the basis of your consent, which you can withdraw at any time by turning Claude off in Settings or using Private mode.</p>
+  <p>We process the install identifier, request counts and service logs to provide and protect the service you asked for (performance of a contract and our legitimate interest in preventing abuse). Messages are sent to Anthropic only on the basis of your consent, which you can withdraw at any time by turning Claude off in Settings.</p>
 
   <h2>Your choices and rights</h2>
   <ul>
-    <li>Use <strong>Private mode</strong>, or leave Claude off, to keep everything on the phone.</li>
+    <li>Leave Claude off (Settings, Advanced) to keep everything on the phone.</li>
     <li>Turn Claude off, or &ldquo;Forget enrolment&rdquo;, in Settings at any time.</li>
     <li>Uninstall the app to delete all data on your phone.</li>
     <li>You can ask us about, or for deletion of, any data we hold about your install (in practice only the install identifier and its counters): write to <strong>info@fx2.it</strong>. You also have the right to complain to a data-protection authority, such as the UK ICO or the authority in your country.</li>
@@ -75,8 +75,17 @@
   <h2>Children</h2>
   <p>AWY is a general-purpose assistant and is not directed at children.</p>
 
-  <h2>Features to come</h2>
-  <p>Planned features such as voice, location (&ldquo;remember where I parked&rdquo;), reminders and messaging will be described here <strong>before</strong> they are released, and each will ask for your permission when first needed.</p>
+  <h2>Voice, camera, screen and location</h2>
+  <p>Each of these asks for Android&rsquo;s permission the first time you use it, and you can withdraw it in the phone&rsquo;s settings at any time.</p>
+  <ul>
+    <li><strong>Microphone.</strong> Used only while AWY is listening. Your words are turned into text by the phone&rsquo;s speech service (for example Google&rsquo;s) and the text is handled like a typed message. AWY does not record or keep audio.</li>
+    <li><strong>Wake word.</strong> If you turn it on, AWY keeps listening in the background (Android shows a notification) and recognises your wake phrase entirely on the phone, with an offline speech model downloaded once from alphacephei.com (Vosk). Nothing is sent until you have said the phrase.</li>
+    <li><strong>Camera (face to face).</strong> If you allow it, one still picture goes to Claude with the message you just spoke, so AWY can see what you show it. Pictures are not stored.</li>
+    <li><strong>Screen.</strong> When you ask AWY about your screen (&ldquo;read my screen&rdquo;, &ldquo;what&rsquo;s this?&rdquo;), or share a screenshot with it, one picture of the screen goes to Claude with that question and is not stored. Android asks your permission each time screen reading starts.</li>
+    <li><strong>Location.</strong> Only when a question needs it (&ldquo;where am I?&rdquo;): the phone&rsquo;s position, and the address the phone looks up for it, go with that question and are not stored.</li>
+    <li><strong>Memory.</strong> Things you ask AWY to remember are kept encrypted on the phone and sent to Claude with your messages so it can use them. You can ask AWY to forget them.</li>
+    <li><strong>Spending.</strong> FX2&rsquo;s proxy counts the tokens each answer used, to show what Claude has cost and the credit you have left. It keeps only these totals and the balance you typed, never message content.</li>
+  </ul>
 
   <h2>Changes</h2>
   <p>We will update this policy as the app changes. The date above shows the current version.</p>
@@ -87,10 +96,10 @@
 
 <article lang="it">
   <h1>AWY — Informativa sulla privacy</h1>
-  <p class="sub">Ultimo aggiornamento: 7 dicembre 2026 · valida per AWY 0.4 e successive</p>
+  <p class="sub">Ultimo aggiornamento: 8 dicembre 2026 · valida per AWY 0.9 e successive</p>
   <p class="note draft">Bozza in revisione. Descrive l'app come funziona oggi e sarà aggiornata prima che AWY sia offerta su Google Play. In caso di differenze, prevale la versione inglese.</p>
 
-  <p>AWY (&ldquo;l'app&rdquo;) è un'app di assistenza personale pubblicata da FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;noi&rdquo;). In breve: <strong>AWY è pensata per tenere la tua vita sul tuo telefono.</strong> Ciò che le dici è memorizzato sul dispositivo, cifrato. Viene inviato a un fornitore di IA solo se hai attivato quel fornitore, e mai quando usi la modalità privata. Non usiamo strumenti di analisi, non ci sono pubblicità e non vendiamo mai i tuoi dati.</p>
+  <p>AWY (&ldquo;l'app&rdquo;) è un'app di assistenza personale pubblicata da FX2 Information Services Limited (&ldquo;FX2&rdquo;, &ldquo;noi&rdquo;). In breve: <strong>AWY è pensata per tenere la tua vita sul tuo telefono.</strong> Ciò che le dici è memorizzato sul dispositivo, cifrato. Viene inviato a un fornitore di IA solo se hai attivato quel fornitore. Non usiamo strumenti di analisi, non ci sono pubblicità e non vendiamo mai i tuoi dati.</p>
 
   <h2>Chi è responsabile</h2>
   <p>FX2 Information Services Limited, società registrata in Inghilterra e Galles, è titolare del trattamento dei pochi dati descritti qui sotto. Contatto: <strong>info@fx2.it</strong>.</p>
@@ -105,7 +114,7 @@
 
   <h2>Quando qualcosa lascia il telefono</h2>
   <ul>
-    <li><strong>Risposte di Claude (solo se lo attivi).</strong> Quando hai collegato AWY e accettato di usare Claude, i messaggi che invii fuori dalla modalità privata, insieme alla conversazione recente e alle tue risposte alla configurazione (il tuo nome, il nome dell'assistente e la lingua) necessarie per rispondere, vengono inviati ad <strong>Anthropic</strong>, il fornitore di Claude, tramite il proxy di FX2. Anthropic li elabora per produrre la risposta secondo i propri termini commerciali e la propria informativa sulla privacy. Con la <strong>modalità privata</strong> attiva, un messaggio non viene mai inviato a Claude.</li>
+    <li><strong>Risposte di Claude (solo se lo attivi).</strong> Quando hai collegato AWY e accettato di usare Claude, i messaggi che invii, insieme alla conversazione recente e alle tue risposte alla configurazione (il tuo nome, il nome dell'assistente e la lingua) necessarie per rispondere, vengono inviati ad <strong>Anthropic</strong>, il fornitore di Claude, tramite il proxy di FX2. Anthropic li elabora per produrre la risposta secondo i propri termini commerciali e la propria informativa sulla privacy. Con Claude disattivato nelle Impostazioni, non gli viene inviato nulla.</li>
     <li><strong>Il proxy di FX2.</strong> Il proxy è un piccolo servizio che gestiamo su Cloudflare. Custodisce la chiave API di Anthropic, così nessuna chiave è memorizzata nell'app. Verifica il tuo token di installazione, conta quante richieste fa la tua installazione ogni giorno e inoltra la richiesta. <strong>Non conserva né registra il contenuto</strong> dei tuoi messaggi. Conserva un <strong>identificatore di installazione</strong> casuale con un contatore giornaliero delle richieste (eliminato automaticamente dopo due giorni) e registra l'identificatore e l'esito di ogni richiesta (per esempio &ldquo;riuscita&rdquo;) in registri di servizio di breve durata. Cloudflare tratta dati di connessione come il tuo indirizzo IP per fornire il servizio.</li>
     <li><strong>Collegamento (registrazione).</strong> Quando colleghi AWY, l'app invia al proxy l'identificatore di installazione casuale e il codice di registrazione che hai inserito; il proxy risponde con un token di installazione.</li>
     <li><strong>Controllo aggiornamenti (solo versione scaricata).</strong> La versione installata dal nostro sito controlla su GitHub se ci sono nuove versioni e le scarica da GitHub. GitHub riceve i normali dati di connessione (come il tuo indirizzo IP) secondo la propria informativa. Non vengono inviati dati personali. La versione di Google Play riceve gli aggiornamenti da Google Play.</li>
@@ -122,11 +131,11 @@
   </ul>
 
   <h2>Basi giuridiche (Regno Unito / SEE)</h2>
-  <p>Trattiamo l'identificatore di installazione, i conteggi delle richieste e i registri di servizio per fornire e proteggere il servizio che hai richiesto (esecuzione di un contratto e nostro legittimo interesse a prevenire abusi). I messaggi vengono inviati ad Anthropic solo sulla base del tuo consenso, che puoi revocare in qualsiasi momento disattivando Claude nelle Impostazioni o usando la modalità privata.</p>
+  <p>Trattiamo l'identificatore di installazione, i conteggi delle richieste e i registri di servizio per fornire e proteggere il servizio che hai richiesto (esecuzione di un contratto e nostro legittimo interesse a prevenire abusi). I messaggi vengono inviati ad Anthropic solo sulla base del tuo consenso, che puoi revocare in qualsiasi momento disattivando Claude nelle Impostazioni.</p>
 
   <h2>Le tue scelte e i tuoi diritti</h2>
   <ul>
-    <li>Usa la <strong>modalità privata</strong>, o lascia Claude disattivato, per tenere tutto sul telefono.</li>
+    <li>Lascia Claude disattivato (Impostazioni, Avanzate) per tenere tutto sul telefono.</li>
     <li>Disattiva Claude, o usa &ldquo;Annulla registrazione&rdquo;, nelle Impostazioni quando vuoi.</li>
     <li>Disinstalla l'app per eliminare tutti i dati sul telefono.</li>
     <li>Puoi chiederci informazioni sui dati che conserviamo sulla tua installazione, o chiederne la cancellazione (in pratica solo l'identificatore di installazione e i suoi contatori), scrivendo a <strong>info@fx2.it</strong>. Hai anche il diritto di presentare reclamo a un'autorità per la protezione dei dati, come l'ICO nel Regno Unito o il Garante per la protezione dei dati personali in Italia.</li>
@@ -135,8 +144,17 @@
   <h2>Minori</h2>
   <p>AWY è un assistente di uso generale e non è rivolta ai minori.</p>
 
-  <h2>Funzioni in arrivo</h2>
-  <p>Le funzioni previste, come voce, posizione (&ldquo;ricorda dove ho parcheggiato&rdquo;), promemoria e messaggi, saranno descritte qui <strong>prima</strong> del rilascio, e ognuna chiederà il tuo permesso la prima volta che serve.</p>
+  <h2>Voce, fotocamera, schermo e posizione</h2>
+  <p>Ognuna di queste funzioni chiede il permesso di Android la prima volta che la usi, e puoi revocarlo in qualsiasi momento nelle impostazioni del telefono.</p>
+  <ul>
+    <li><strong>Microfono.</strong> Usato solo mentre AWY ascolta. Le tue parole vengono trasformate in testo dal servizio vocale del telefono (per esempio quello di Google) e il testo è trattato come un messaggio scritto. AWY non registra né conserva l&rsquo;audio.</li>
+    <li><strong>Parola di attivazione.</strong> Se la attivi, AWY resta in ascolto in sottofondo (Android mostra una notifica) e riconosce la tua frase interamente sul telefono, con un modello vocale offline scaricato una volta da alphacephei.com (Vosk). Non viene inviato nulla finché non hai detto la frase.</li>
+    <li><strong>Fotocamera (faccia a faccia).</strong> Se lo consenti, un&rsquo;immagine fissa va a Claude con il messaggio che hai appena detto, così AWY vede ciò che gli mostri. Le immagini non vengono conservate.</li>
+    <li><strong>Schermo.</strong> Quando chiedi ad AWY del tuo schermo (&ldquo;leggi lo schermo&rdquo;, &ldquo;cos&rsquo;è questo?&rdquo;), o gli condividi uno screenshot, un&rsquo;immagine dello schermo va a Claude con quella domanda e non viene conservata. Android chiede il permesso ogni volta che la lettura dello schermo inizia.</li>
+    <li><strong>Posizione.</strong> Solo quando una domanda lo richiede (&ldquo;dove sono?&rdquo;): la posizione del telefono, e l&rsquo;indirizzo che il telefono ricava, accompagnano quella domanda e non vengono conservati.</li>
+    <li><strong>Memoria.</strong> Le cose che chiedi ad AWY di ricordare sono conservate cifrate sul telefono e inviate a Claude con i tuoi messaggi perché possa usarle. Puoi chiedere ad AWY di dimenticarle.</li>
+    <li><strong>Spesa.</strong> Il proxy di FX2 conta i token usati da ogni risposta, per mostrare quanto è costato Claude e il credito rimasto. Conserva solo questi totali e il saldo che hai scritto, mai il contenuto dei messaggi.</li>
+  </ul>
 
   <h2>Modifiche</h2>
   <p>Aggiorneremo questa informativa man mano che l'app cambia. La data in alto indica la versione corrente.</p>
