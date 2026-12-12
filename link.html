@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Link your AWY · AWY — Always With You</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E5E5A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""> AWY</a>
+  </div>
+</header>
+<main class="wrap" style="padding: 2rem 0 4rem; max-width: 36rem">
+  <h1>Link your AWY</h1>
+  <p>Someone invited you to link your AWY with theirs, so your AWYs can pass messages and reminders between you. Messages are end-to-end encrypted: only your two phones can read them.</p>
+  <p lang="it"><em>Qualcuno ti ha invitato a collegare il tuo AWY con il suo, così i vostri AWY possono passarsi messaggi e promemoria. I messaggi sono cifrati: solo i vostri due telefoni possono leggerli.</em></p>
+  <p><a id="open" class="button" href="#">Open in AWY / Apri in AWY</a></p>
+  <p>Or tell your AWY / Oppure di’ al tuo AWY: <strong>“accept the AWY link <span id="code">…</span>”</strong></p>
+  <p>Don’t have AWY yet? / Non hai ancora AWY? <a href="index.html">Get it here / Scaricalo qui</a>, then come back to this page.</p>
+</main>
+<script>
+  // The code is in the address after "#", which browsers never send to any server.
+  const code = decodeURIComponent(location.hash.slice(1)).replace(/[^0-9A-Za-z-]/g, "").slice(0, 24);
+  document.getElementById("code").textContent = code || "(missing code)";
+  document.getElementById("open").href = code
+    ? "intent://link/" + code + "#Intent;scheme=awy;package=it.fx2.awy;end"
+    : "index.html";
+</script>
+</body>
+</html>
