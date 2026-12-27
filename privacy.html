@@ -35,7 +35,7 @@
 <main class="wrap doc">
 <article lang="en">
   <h1>AWY: Privacy Policy</h1>
-  <p class="sub">Last updated: 27 December 2026 · applies to AWY 0.23 and later</p>
+  <p class="sub">Last updated: 27 December 2026 · applies to AWY 0.24 and later</p>
   <p class="note draft">Draft, under review. It describes the app as it works today and will be finalised before AWY is offered on Google Play. The English text prevails.</p>
   <p>AWY (“the app”) is a personal assistant app published by FX2 Information Services Limited (“FX2”, “we”, “us”). In short: <strong>AWY keeps your life on your phone.</strong> What you tell it is stored on your device, encrypted. Something leaves the phone only when a feature you use needs it, and this page lists every case. There are no analytics and no ads, and we never sell your data.</p>
   <h2>Who is responsible</h2>
@@ -48,7 +48,8 @@
     <li><strong>Places:</strong> where you parked, and where a Bluetooth device was last connected.</li>
     <li><strong>Access tokens</strong> for our service and for the apps and trackers you connect.</li>
   </ul>
-  <p>Conversations, memories and settings are in an <strong>encrypted database</strong> whose key is protected by the phone’s secure hardware (Android Keystore). App backup is off, so nothing is copied to cloud backups. Uninstalling AWY deletes it all.</p>
+  <p>Conversations, memories and settings are in an <strong>encrypted database</strong> whose key is protected by the phone’s secure hardware (Android Keystore). Android’s automatic backup is off, so nothing is copied to cloud backups. Uninstalling AWY deletes it all.</p>
+  <p>If you make a <strong>backup</strong>, AWY writes one file, encrypted with the password you choose, to the place you pick. It holds your memories, chat, settings, access tokens and files, but not faces or voices. FX2 never receives the file or the password. It stays where you put it until you delete it.</p>
   <h2>The AI that answers you</h2>
   <p>You choose which AI AWY uses. An online one receives your message, the recent conversation, your name and language, and whatever the question needs, such as a picture, a page, a file’s text, a message you asked AWY to read or a contact you named. It receives your <strong>memories, contacts, WhatsApp messages and connected-app data</strong> only if you share your memory with that AI. This is on by default for Claude and Groq, off for the others, and you can change it for each one.</p>
   <div class="table"><table>
@@ -77,6 +78,7 @@
     <tr><td>GPS trackers</td><td>Requests to the Traccar server you typed.</td></tr>
     <tr><td>Teach AWY (FX2’s own builds)</td><td>The change you describe, to a private GitHub project, where Claude works on it.</td></tr>
     <tr><td>Updates and downloads</td><td>Connection data such as your IP address, to GitHub, Hugging Face or alphacephei.com (offline speech).</td></tr>
+    <tr><td>Reporting an answer</td><td>The answer you pick, your reason and note, the name of the AI and AWY’s version, to FX2. Not your own messages or your name.</td></tr>
     <tr><td>Error report</td><td>Errors, settings and phone model, to whoever you share it with. Never your messages.</td></tr>
   </table></div>
   <h2>Permissions that deserve a closer look</h2>
@@ -90,18 +92,19 @@
   <h2>Other people</h2>
   <p>AWY can remember other people’s faces, voices, messages and details. Ask them first. In many countries a face or voice fingerprint is specially protected biometric data and needs that person’s clear consent. You can delete any of them in Settings.</p>
   <h2>What our service keeps</h2>
-  <p>Requests to online services pass through a small FX2 service hosted by Cloudflare, so that no provider keys are in the app. It <strong>does not store or log what you say, send or receive</strong>. It keeps:</p>
+  <p>Requests to online services pass through a small FX2 service hosted by Cloudflare, so that no provider keys are in the app. It <strong>does not store or log what you say, send or receive</strong>, except an answer you choose to report. It keeps:</p>
   <ul>
     <li>a random <strong>install number</strong> with a daily request count, deleted after two days;</li>
     <li>short-lived <strong>service logs</strong> with that number, the kind of request and whether it worked;</li>
     <li>for linked AWYs: which two installs are linked, the name in an invite (7 days at most), sealed messages (30 days at most) and the address Google uses to reach the phone;</li>
+    <li><strong>reports</strong> of answers, deleted after 90 days, and a scrambled form of the sender’s IP address, used only to limit how many can be sent and deleted after two days;</li>
     <li><strong>totals</strong> of what the online AI has cost, not tied to any message.</li>
   </ul>
   <p>Cloudflare processes your IP address to deliver the service.</p>
   <h2>Providers and other countries</h2>
   <p>Several of these companies are in the United States or work worldwide, so data may be processed outside the UK and the EEA. Each handles what it receives under its own terms and privacy policy.</p>
   <h2>Legal bases (UK / EEA)</h2>
-  <p>We process install numbers, counts and logs to provide the service you asked for and, in our legitimate interest, to protect it from abuse. Content goes to an online AI, voice or face provider because you chose to use it. You can withdraw that choice at any time in Settings.</p>
+  <p>We process install numbers, counts and logs to provide the service you asked for and, in our legitimate interest, to protect it from abuse. We read reports of answers to keep AWY safe, also in our legitimate interest. Content goes to an online AI, voice or face provider because you chose to use it. You can withdraw that choice at any time in Settings.</p>
   <h2>Your choices and rights</h2>
   <ul>
     <li>Use the AI on the phone, and the phone’s own voice, to keep chats away from online AIs.</li>
@@ -117,7 +120,7 @@
 </article>
 <article lang="it">
   <h1>AWY: Informativa sulla privacy</h1>
-  <p class="sub">Ultimo aggiornamento: 27 dicembre 2026 · vale per AWY 0.23 e successive</p>
+  <p class="sub">Ultimo aggiornamento: 27 dicembre 2026 · vale per AWY 0.24 e successive</p>
   <p class="note draft">Bozza, in revisione. Descrive l’app come funziona oggi e sarà resa definitiva prima che AWY arrivi su Google Play. Fa fede il testo inglese.</p>
   <p>AWY (“l’app”) è un assistente personale pubblicato da FX2 Information Services Limited (“FX2”, “noi”). In breve: <strong>AWY tiene la tua vita sul tuo telefono.</strong> Ciò che gli dici è conservato sul dispositivo, cifrato. Qualcosa lascia il telefono solo quando serve a una funzione che usi, e questa pagina elenca tutti i casi. Non ci sono analisi statistiche né pubblicità, e non vendiamo mai i tuoi dati.</p>
   <h2>Chi è il titolare</h2>
@@ -130,7 +133,8 @@
     <li><strong>Luoghi:</strong> dove hai parcheggiato e dove un dispositivo Bluetooth era collegato l’ultima volta.</li>
     <li><strong>Token di accesso</strong> al nostro servizio e alle app e ai localizzatori che colleghi.</li>
   </ul>
-  <p>Conversazioni, ricordi e impostazioni sono in un <strong>database cifrato</strong>, con la chiave protetta dall’hardware sicuro del telefono (Android Keystore). Il backup dell’app è disattivato, quindi nulla finisce nei backup cloud. Disinstallando AWY si elimina tutto.</p>
+  <p>Conversazioni, ricordi e impostazioni sono in un <strong>database cifrato</strong>, con la chiave protetta dall’hardware sicuro del telefono (Android Keystore). Il backup automatico di Android è disattivato, quindi nulla finisce nei backup cloud. Disinstallando AWY si elimina tutto.</p>
+  <p>Se crei un <strong>backup</strong>, AWY scrive un unico file, cifrato con la password che scegli, nel posto che indichi. Contiene ricordi, chat, impostazioni, token di accesso e file, ma non volti o voci. FX2 non riceve mai il file né la password. Il file resta dove lo metti finché non lo elimini.</p>
   <h2>L’IA che ti risponde</h2>
   <p>Scegli tu quale IA usa AWY. Una online riceve il tuo messaggio, la conversazione recente, il tuo nome e la lingua, e ciò che serve alla domanda, come un’immagine, una pagina, il testo di un file, un messaggio che hai chiesto di leggere o un contatto che hai nominato. Riceve <strong>ricordi, contatti, messaggi WhatsApp e dati delle app collegate</strong> solo se condividi la memoria con quell’IA. È attivo all’inizio per Claude e Groq, disattivato per le altre, e puoi cambiarlo per ognuna.</p>
   <div class="table"><table>
@@ -159,6 +163,7 @@
     <tr><td>Localizzatori GPS</td><td>Richieste al server Traccar che hai indicato.</td></tr>
     <tr><td>Insegna ad AWY (versioni proprie di FX2)</td><td>La modifica che descrivi, a un progetto GitHub privato, dove Claude ci lavora.</td></tr>
     <tr><td>Aggiornamenti e scaricamenti</td><td>Dati di connessione come l’indirizzo IP, a GitHub, Hugging Face o alphacephei.com (voce offline).</td></tr>
+    <tr><td>Segnalare una risposta</td><td>La risposta che scegli, il motivo e la nota, il nome dell’IA e la versione di AWY, a FX2. Non i tuoi messaggi né il tuo nome.</td></tr>
     <tr><td>Segnalazione errori</td><td>Errori, impostazioni e modello del telefono, a chi decidi di inviarlo. Mai i tuoi messaggi.</td></tr>
   </table></div>
   <h2>Permessi da conoscere meglio</h2>
@@ -172,18 +177,19 @@
   <h2>Le altre persone</h2>
   <p>AWY può ricordare volti, voci, messaggi e dettagli di altre persone. Chiedi prima il permesso. In molti paesi l’impronta di un volto o di una voce è un dato biometrico protetto e richiede il consenso esplicito della persona. Puoi eliminarle nelle Impostazioni.</p>
   <h2>Cosa conserva il nostro servizio</h2>
-  <p>Le richieste ai servizi online passano da un piccolo servizio di FX2 ospitato da Cloudflare, così nell’app non ci sono chiavi dei fornitori. <strong>Non conserva né registra ciò che dici, invii o ricevi</strong>. Conserva:</p>
+  <p>Le richieste ai servizi online passano da un piccolo servizio di FX2 ospitato da Cloudflare, così nell’app non ci sono chiavi dei fornitori. <strong>Non conserva né registra ciò che dici, invii o ricevi</strong>, tranne una risposta che scegli di segnalare. Conserva:</p>
   <ul>
     <li>un <strong>numero di installazione</strong> casuale con il conteggio giornaliero delle richieste, eliminato dopo due giorni;</li>
     <li><strong>registri di servizio</strong> di breve durata con quel numero, il tipo di richiesta e l’esito;</li>
     <li>per gli AWY collegati: quali due installazioni sono collegate, il nome in un invito (al massimo 7 giorni), i messaggi sigillati (al massimo 30 giorni) e l’indirizzo con cui Google raggiunge il telefono;</li>
+    <li>le <strong>segnalazioni</strong> di risposte, eliminate dopo 90 giorni, e una forma cifrata dell’indirizzo IP di chi le invia, usata solo per limitarne il numero ed eliminata dopo due giorni;</li>
     <li>i <strong>totali</strong> del costo dell’IA online, non legati ad alcun messaggio.</li>
   </ul>
   <p>Cloudflare tratta il tuo indirizzo IP per fornire il servizio.</p>
   <h2>Fornitori e altri paesi</h2>
   <p>Molte di queste società hanno sede negli Stati Uniti o operano in tutto il mondo, quindi i dati possono essere trattati fuori dal Regno Unito e dal SEE. Ognuna tratta ciò che riceve secondo i propri termini e la propria informativa.</p>
   <h2>Basi giuridiche (Regno Unito / SEE)</h2>
-  <p>Trattiamo numeri di installazione, conteggi e registri per fornire il servizio che hai richiesto e, per nostro legittimo interesse, per proteggerlo dagli abusi. I contenuti vanno a un fornitore online di IA, voce o volto perché hai scelto di usarlo. Puoi revocare la scelta in qualsiasi momento nelle Impostazioni.</p>
+  <p>Trattiamo numeri di installazione, conteggi e registri per fornire il servizio che hai richiesto e, per nostro legittimo interesse, per proteggerlo dagli abusi. Leggiamo le segnalazioni di risposte per mantenere AWY sicuro, sempre per nostro legittimo interesse. I contenuti vanno a un fornitore online di IA, voce o volto perché hai scelto di usarlo. Puoi revocare la scelta in qualsiasi momento nelle Impostazioni.</p>
   <h2>Le tue scelte e i tuoi diritti</h2>
   <ul>
     <li>Usa l’IA sul telefono e la voce del telefono per non inviare le chat a IA online.</li>
