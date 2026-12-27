@@ -10,6 +10,7 @@ the public website, the legal pages and the downloadable APK.
 - **Download the APK (no login):** https://github.com/FX2LTD/AWY-dist/releases/latest
 - **Requirements and installation:** https://fx2ltd.github.io/AWY-dist/requirements.html
 - **Privacy policy:** https://fx2ltd.github.io/AWY-dist/privacy.html
+- **Help and data deletion:** https://fx2ltd.github.io/AWY-dist/support.html
 - **Terms of Service:** https://fx2ltd.github.io/AWY-dist/terms.html
 - **On Google Play:** coming later (package `it.fx2.awy`).
 
