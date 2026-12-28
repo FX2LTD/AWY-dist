@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Use a shared AI computer with AWY</title>
+<meta name="description" content="An invitation to use someone’s AI computer with AWY.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E5E5A">
+<link rel="canonical" href="https://fx2ltd.github.io/AWY-dist/join.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AWY">
+<meta property="og:title" content="Use a shared AI computer with AWY">
+<meta property="og:description" content="An invitation to use someone’s AI computer with AWY.">
+<meta property="og:url" content="https://fx2ltd.github.io/AWY-dist/join.html">
+<meta property="og:image" content="https://fx2ltd.github.io/AWY-dist/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""> AWY</a>
+    <div class="controls">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="it" aria-pressed="false">IT</button>
+      <button type="button" data-cycle-theme>Theme: auto</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap doc">
+<article lang="en">
+  <h1>You’re invited to use an AI computer</h1>
+  <p>Someone you know is sharing their own AI computer with you, for use in <strong>AWY</strong>, a personal assistant app for Android. This invitation works once.</p>
+  <p><a class="btn primary" data-open href="#">Open in AWY</a> <a class="btn secondary" data-copy href="#">Copy the link</a></p>
+  <p data-copied hidden>Copied. In AWY, tap “Paste link”.</p>
+  <p class="note" data-missing hidden>This link is incomplete. Ask for the whole link or a new invitation.</p>
+  <h2>Before you agree</h2>
+  <p>Your messages will go to that person’s computer to be answered, and whoever runs it could read them. Agree only if you know and trust them. AWY shows the address and asks you first.</p>
+  <h2>Don’t have AWY yet?</h2>
+  <ol>
+    <li>Tap “Copy the link” above.</li>
+    <li><a href="requirements.html">Get AWY</a> and open it.</li>
+    <li>When it asks which AI to use, or in Settings → Connections, tap “Paste link”.</li>
+  </ol>
+</article>
+<article lang="it">
+  <h1>Hai un invito a usare un computer IA</h1>
+  <p>Qualcuno che conosci condivide con te il proprio computer IA, da usare in <strong>AWY</strong>, un’app di assistente personale per Android. Questo invito vale una volta sola.</p>
+  <p><a class="btn primary" data-open href="#">Apri in AWY</a> <a class="btn secondary" data-copy href="#">Copia il link</a></p>
+  <p data-copied hidden>Copiato. In AWY tocca “Incolla link”.</p>
+  <p class="note" data-missing hidden>Questo link è incompleto. Chiedi il link intero o un nuovo invito.</p>
+  <h2>Prima di accettare</h2>
+  <p>I tuoi messaggi andranno al computer di quella persona per avere risposta, e chi lo gestisce potrebbe leggerli. Accetta solo se la conosci e ti fidi. AWY ti mostra l’indirizzo e chiede conferma.</p>
+  <h2>Non hai ancora AWY?</h2>
+  <ol>
+    <li>Tocca “Copia il link” qui sopra.</li>
+    <li><a href="requirements.html">Scarica AWY</a> e aprila.</li>
+    <li>Quando chiede quale IA usare, oppure in Impostazioni → Collegamenti, tocca “Incolla link”.</li>
+  </ol>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="index.html"><span lang="en">Home</span><span lang="it">Home</span></a>
+      <a href="requirements.html"><span lang="en">Get AWY</span><span lang="it">Scarica AWY</span></a>
+      <a href="support.html"><span lang="en">Help</span><span lang="it">Aiuto</span></a>
+      <a href="privacy.html"><span lang="en">Privacy</span><span lang="it">Privacy</span></a>
+      <a href="terms.html"><span lang="en">Terms</span><span lang="it">Termini</span></a>
+      <a href="https://github.com/FX2LTD/AWY-dist/releases"><span lang="en">All versions</span><span lang="it">Tutte le versioni</span></a>
+      <a href="mailto:info@fx2.it">info@fx2.it</a>
+    </div>
+    <p lang="en">AWY is a product of FX2 Information Services Limited, registered in England &amp; Wales.</p><p lang="it">AWY è un prodotto di FX2 Information Services Limited, società registrata in Inghilterra e Galles.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script>
+  // The invitation is in the address after "#", which browsers never send to any server.
+  (function () {
+    var all = function (name, use) { document.querySelectorAll("[data-" + name + "]").forEach(use); };
+    var p = new URLSearchParams(location.hash.slice(1));
+    var proxy = p.get("proxy") || "", code = p.get("code") || "", from = (p.get("from") || "").slice(0, 40);
+    if (!/^https:\/\/[A-Za-z0-9.-]+$/.test(proxy) || !/^[0-9A-Z]{10,40}$/.test(code)) {
+      all("missing", function (e) { e.hidden = false; });
+      all("open", function (e) { e.hidden = true; e.style.display = "none"; });
+      all("copy", function (e) { e.style.display = "none"; });
+      return;
+    }
+    var esc = function (s) { return encodeURIComponent(s).replace(/'/g, "%27"); };
+    var query = "proxy=" + esc(proxy) + "&code=" + code + "&from=" + esc(from);
+    all("open", function (e) { e.href = "intent://ldn?" + query + "#Intent;scheme=awy;package=it.fx2.awy;end"; });
+    all("copy", function (e) {
+      e.addEventListener("click", function (event) {
+        event.preventDefault();
+        navigator.clipboard.writeText("awy://ldn?" + query).then(function () { all("copied", function (c) { c.hidden = false; }); });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

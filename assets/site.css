@@ -92,3 +92,14 @@ footer .links { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
 .table table { border-collapse: collapse; width: 100%; }
 .table th, .table td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line); }
 .table td:first-child { font-weight: 700; min-width: 120px; }
+
+/* The form on own-ai.html. */
+[hidden] { display: none !important; }
+button.btn { background: none; font: inherit; font-weight: 700; cursor: pointer; }
+button.btn.primary { background: var(--accent); }
+.fields { display: grid; gap: 6px; max-width: 560px; }
+.fields label { font-weight: 700; margin-top: 10px; }
+.fields input { width: 100%; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--dim);
+  background: var(--bg); color: var(--fg); font: inherit; }
+#qr { display: block; border-radius: 16px; max-width: 100%; }
+code { overflow-wrap: anywhere; }

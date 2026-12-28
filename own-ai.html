@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Use your own AI server with AWY</title>
+<meta name="description" content="Connect AWY to an AI on your own computer: a safe setup in a few steps, and a QR code made in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0E5E5A">
+<link rel="canonical" href="https://fx2ltd.github.io/AWY-dist/own-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AWY">
+<meta property="og:title" content="Use your own AI server with AWY">
+<meta property="og:description" content="Connect AWY to an AI on your own computer: a safe setup in a few steps, and a QR code made in your browser.">
+<meta property="og:url" content="https://fx2ltd.github.io/AWY-dist/own-ai.html">
+<meta property="og:image" content="https://fx2ltd.github.io/AWY-dist/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt=""> AWY</a>
+    <div class="controls">
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-set-lang="it" aria-pressed="false">IT</button>
+      <button type="button" data-cycle-theme>Theme: auto</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap doc">
+<div lang="en">
+  <h1>Use your own AI server with AWY</h1>
+  <p class="sub">For people comfortable setting up a computer. AWY talks straight to your server; FX2 isn’t in between.</p>
+  <p>Any server with an OpenAI-style address works: Ollama, LM Studio or a paid provider. If yours already has an https address and a key, go straight to <a href="#code">the QR code</a>.</p>
+  <h2>1. The AI, on your computer</h2>
+  <ul>
+    <li>Install <a href="https://ollama.com/download">Ollama</a> and download a model that can use tools, for example <code>ollama pull gemma4:26b</code> (best with 32 GB of memory) or the smaller <code>ollama pull qwen3.5:9b</code>.</li>
+    <li>Give it room for AWY’s instructions: set <code>OLLAMA_CONTEXT_LENGTH</code> to <code>16384</code> or more, then restart Ollama.</li>
+    <li>Stop the computer from going to sleep.</li>
+  </ul>
+  <h2>2. A private way in</h2>
+  <p class="note draft"><strong>Ollama has no password.</strong> Never open its port on your router or put it on the internet without the lock below: anyone who found it could use your computer.</p>
+  <p>Cloudflare Tunnel works on its free plan. You need a domain on Cloudflare.</p>
+  <ol>
+    <li>In Cloudflare’s Zero Trust, first create a <strong>service token</strong> (Access → Service auth). Keep the Client ID and Client Secret.</li>
+    <li>Add a self-hosted <strong>application</strong> for the address you will use, such as <code>ai.your-domain.com</code>, with one policy: action <strong>Service Auth</strong>, include your service token.</li>
+    <li>Only then create the <strong>tunnel</strong> on your computer, with that address leading to <code>http://localhost:11434</code>. Set its HTTP Host Header to <code>localhost:11434</code>.</li>
+    <li><strong>Check the lock:</strong> open <code>https://ai.your-domain.com/api/tags</code> in a browser. You must be refused. If you see a list of models, stop the tunnel and check step 2.</li>
+  </ol>
+</div>
+<div lang="it">
+  <h1>Usa un tuo server di IA con AWY</h1>
+  <p class="sub">Per chi sa configurare un computer. AWY parla direttamente con il tuo server; FX2 non sta in mezzo.</p>
+  <p>Funziona con qualsiasi server con un indirizzo in stile OpenAI: Ollama, LM Studio o un fornitore a pagamento. Se il tuo ha già un indirizzo https e una chiave, vai subito al <a href="#code">codice QR</a>.</p>
+  <h2>1. L’IA, sul tuo computer</h2>
+  <ul>
+    <li>Installa <a href="https://ollama.com/download">Ollama</a> e scarica un modello che sappia usare gli strumenti, per esempio <code>ollama pull gemma4:26b</code> (meglio con 32 GB di memoria) o il più piccolo <code>ollama pull qwen3.5:9b</code>.</li>
+    <li>Dagli spazio per le istruzioni di AWY: imposta <code>OLLAMA_CONTEXT_LENGTH</code> a <code>16384</code> o più, poi riavvia Ollama.</li>
+    <li>Evita che il computer vada in sospensione.</li>
+  </ul>
+  <h2>2. Un accesso privato</h2>
+  <p class="note draft"><strong>Ollama non ha password.</strong> Non aprire mai la sua porta sul router e non metterlo su internet senza la protezione qui sotto: chiunque lo trovasse potrebbe usare il tuo computer.</p>
+  <p>Cloudflare Tunnel funziona con il piano gratuito. Serve un dominio su Cloudflare.</p>
+  <ol>
+    <li>In Zero Trust di Cloudflare crea prima un <strong>token di servizio</strong> (Access → Service auth). Conserva Client ID e Client Secret.</li>
+    <li>Aggiungi un’<strong>applicazione</strong> self-hosted per l’indirizzo che userai, come <code>ai.tuo-dominio.com</code>, con una sola regola: azione <strong>Service Auth</strong>, includi il tuo token di servizio.</li>
+    <li>Solo dopo crea il <strong>tunnel</strong> sul tuo computer, con quell’indirizzo verso <code>http://localhost:11434</code>. Imposta HTTP Host Header a <code>localhost:11434</code>.</li>
+    <li><strong>Controlla la protezione:</strong> apri <code>https://ai.tuo-dominio.com/api/tags</code> in un browser. L’accesso deve essere rifiutato. Se vedi un elenco di modelli, ferma il tunnel e ricontrolla il punto 2.</li>
+  </ol>
+</div>
+<section id="code">
+  <h2><span lang="en">3. Your QR code</span><span lang="it">3. Il tuo codice QR</span></h2>
+  <p lang="en">The code is made in this page. What you type isn’t sent or saved anywhere.</p>
+  <p lang="it">Il codice viene creato in questa pagina. Ciò che scrivi non viene inviato né salvato da nessuna parte.</p>
+  <form id="form" class="fields" novalidate>
+    <label for="url"><span lang="en">Server address</span><span lang="it">Indirizzo del server</span></label>
+    <input id="url" type="url" placeholder="https://ai.your-domain.com" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <label for="model"><span lang="en">Model name</span><span lang="it">Nome del modello</span></label>
+    <input id="model" type="text" placeholder="gemma4:26b" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <label for="key"><span lang="en">Key (only if your server needs one)</span><span lang="it">Chiave (solo se il server la richiede)</span></label>
+    <input id="key" type="password" placeholder="" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <label for="id"><span lang="en">Cloudflare Access Client ID (if you use it)</span><span lang="it">Client ID di Cloudflare Access (se lo usi)</span></label>
+    <input id="id" type="text" placeholder="….access" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <label for="secret"><span lang="en">Cloudflare Access Client Secret</span><span lang="it">Client Secret di Cloudflare Access</span></label>
+    <input id="secret" type="password" placeholder="" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <p class="note draft" role="alert" data-problem="url" hidden><span lang="en">Type a full address starting with https://, without a password or “?” in it.</span><span lang="it">Scrivi un indirizzo completo che inizi con https://, senza password né “?”.</span></p>
+    <p class="note draft" role="alert" data-problem="model" hidden><span lang="en">Type the model’s name.</span><span lang="it">Scrivi il nome del modello.</span></p>
+    <p class="note draft" role="alert" data-problem="access" hidden><span lang="en">Fill in both the Client ID and the Client Secret, or leave both empty.</span><span lang="it">Compila sia il Client ID sia il Client Secret, oppure lascia vuoti entrambi.</span></p>
+    <p class="note draft" role="alert" data-problem="characters" hidden><span lang="en">The key or token contains characters that can’t be used. Copy it again.</span><span lang="it">La chiave o il token contiene caratteri non validi. Copiali di nuovo.</span></p>
+    <p class="note draft" role="alert" data-problem="long" hidden><span lang="en">That is too long for a QR code. Type it in AWY instead.</span><span lang="it">È troppo lungo per un codice QR. Scrivilo direttamente in AWY.</span></p>
+    <p><button class="btn primary" type="submit"><span lang="en">Make the QR code</span><span lang="it">Crea il codice QR</span></button></p>
+  </form>
+  <div id="result" hidden>
+    <canvas id="qr" width="300" height="300" role="img" aria-label="QR"></canvas>
+    <p lang="en">In AWY, open <strong>Settings → Connections</strong> and tap <strong>Scan QR code</strong> (or do it during setup, when AWY asks which AI to use). On this same phone, copy the link and tap <strong>Paste link</strong>.</p>
+    <p lang="it">In AWY apri <strong>Impostazioni → Collegamenti</strong> e tocca <strong>Scansiona QR</strong> (oppure fallo durante la configurazione, quando AWY chiede quale IA usare). Sullo stesso telefono, copia il link e tocca <strong>Incolla link</strong>.</p>
+    <p class="note draft"><span lang="en">This code contains your key. Show it only to people who may use your server, and don’t post it.</span><span lang="it">Questo codice contiene la tua chiave. Mostralo solo a chi può usare il tuo server e non pubblicarlo.</span></p>
+    <p><button id="copy" class="btn secondary" type="button"><span lang="en">Copy the link</span><span lang="it">Copia il link</span></button>
+      <button id="clear" class="btn secondary" type="button"><span lang="en">Clear</span><span lang="it">Cancella</span></button>
+      <span id="copied" role="status" hidden><span lang="en">Copied</span><span lang="it">Copiato</span></span></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="index.html"><span lang="en">Home</span><span lang="it">Home</span></a>
+      <a href="requirements.html"><span lang="en">Get AWY</span><span lang="it">Scarica AWY</span></a>
+      <a href="support.html"><span lang="en">Help</span><span lang="it">Aiuto</span></a>
+      <a href="privacy.html"><span lang="en">Privacy</span><span lang="it">Privacy</span></a>
+      <a href="terms.html"><span lang="en">Terms</span><span lang="it">Termini</span></a>
+      <a href="https://github.com/FX2LTD/AWY-dist/releases"><span lang="en">All versions</span><span lang="it">Tutte le versioni</span></a>
+      <a href="mailto:info@fx2.it">info@fx2.it</a>
+    </div>
+    <p lang="en">AWY is a product of FX2 Information Services Limited, registered in England &amp; Wales.</p><p lang="it">AWY è un prodotto di FX2 Information Services Limited, società registrata in Inghilterra e Galles.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/qrcode.js"></script>
+<script src="assets/own-ai.js"></script>
+</body>
+</html>

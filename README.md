@@ -11,6 +11,7 @@ the public website, the legal pages and the downloadable APK.
 - **Requirements and installation:** https://fx2ltd.github.io/AWY-dist/requirements.html
 - **Privacy policy:** https://fx2ltd.github.io/AWY-dist/privacy.html
 - **Help and data deletion:** https://fx2ltd.github.io/AWY-dist/support.html
+- **Use your own AI server (guide and QR code):** https://fx2ltd.github.io/AWY-dist/own-ai.html
 - **Terms of Service:** https://fx2ltd.github.io/AWY-dist/terms.html
 - **On Google Play:** coming later (package `it.fx2.awy`).
 
