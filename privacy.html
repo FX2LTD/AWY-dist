@@ -69,7 +69,7 @@
     <tr><td>Speaking to AWY</td><td>Your speech, to the phone’s speech service (often Google’s), which turns it into text under its own policy. AWY doesn’t keep the recording.</td></tr>
     <tr><td>Natural voice</td><td>The text to read aloud, to ElevenLabs or Google.</td></tr>
     <tr><td>Lifelike face</td><td>AWY’s voice, to Simli, which sends back the moving face. Your own voice and camera don’t go to Simli.</td></tr>
-    <tr><td>Camera and screen</td><td>A still picture, with your question, to the AI you chose. AWY doesn’t store it.</td></tr>
+    <tr><td>Camera and screen</td><td>A still picture, with your question, to the AI you chose. If you call AWY as your phone’s assistant and ask about what is showing, the text of that page goes too, without password fields. AWY doesn’t store either.</td></tr>
     <tr><td>Listening to a recording</td><td>A clip of it, to Google (Gemini).</td></tr>
     <tr><td>Naming a song</td><td>A short clip, to AudD.</td></tr>
     <tr><td>“Where am I?”</td><td>Your position, to the AI you chose, and to the phone’s address service (usually Google) to find the address.</td></tr>
@@ -77,7 +77,7 @@
     <tr><td>Waking a linked phone</td><td>The sealed message or a “check your inbox” signal, through Google’s Firebase Cloud Messaging.</td></tr>
     <tr><td>Connected FX2 apps</td><td>Your request, to that app (Events, Estate or Expense Manager). Its answer, which for Expense Manager includes bills and spending, goes to the AI you chose. Changes wait for your yes.</td></tr>
     <tr><td>GPS trackers</td><td>Requests to the Traccar server you typed.</td></tr>
-    <tr><td>Teach AWY (FX2’s own builds)</td><td>The change you describe, to a private GitHub project, where Claude works on it.</td></tr>
+    <tr><td>Teach AWY (only phones set up with FX2’s own code)</td><td>The change you describe, to a private GitHub project, where Claude works on it.</td></tr>
     <tr><td>Updates and downloads</td><td>Connection data such as your IP address, to GitHub, Hugging Face or alphacephei.com (offline speech).</td></tr>
     <tr><td>Reporting an answer</td><td>The answer you pick, your reason and note, the name of the AI and AWY’s version, to FX2. Not your own messages or your name.</td></tr>
     <tr><td>Error report</td><td>Errors, settings and phone model, to whoever you share it with. Never your messages.</td></tr>
@@ -85,7 +85,7 @@
   <h2>Permissions that deserve a closer look</h2>
   <ul>
     <li><strong>Background listening.</strong> If you turn on the wake phrase, AWY listens all the time and recognises the phrase on the phone. Nothing is sent before you say it. Android shows a notification while it listens.</li>
-    <li><strong>Location sharing.</strong> A linked person sees your position only if you allow it for them: when they ask, regularly, or live for a while. The first two can work with AWY closed, using Android’s background location permission. Turn it off per person at any time.</li>
+    <li><strong>Location sharing.</strong> A linked person sees your position only if you allow it for them: when they ask, regularly, or live for a while. In the downloaded version, the first two can work with AWY closed, using Android’s background location permission. Turn it off per person at any time.</li>
     <li><strong>Notification access</strong> (downloaded version). Android gives this for all notifications, but AWY looks only at WhatsApp’s. Messages stay in the phone’s memory, not on disk, and reach an AI only when you ask about them.</li>
     <li><strong>Accessibility</strong> (downloaded version). To use other apps for you, AWY reads the text on the screen and taps. That text goes to the AI you chose while it does the task. AWY doesn’t type passwords. Android shows when the service is on, and you can turn it off there.</li>
     <li><strong>Contacts.</strong> Only contacts matching a name you asked for are used. The address book is never sent.</li>
@@ -156,7 +156,7 @@
     <tr><td>Parlare ad AWY</td><td>La tua voce, al servizio vocale del telefono (spesso Google), che la trasforma in testo secondo la propria informativa. AWY non conserva la registrazione.</td></tr>
     <tr><td>Voce naturale</td><td>Il testo da leggere, a ElevenLabs o Google.</td></tr>
     <tr><td>Volto realistico</td><td>La voce di AWY, a Simli, che restituisce il volto in movimento. La tua voce e la tua fotocamera non vanno a Simli.</td></tr>
-    <tr><td>Fotocamera e schermo</td><td>Un’immagine fissa, con la domanda, all’IA che hai scelto. AWY non la conserva.</td></tr>
+    <tr><td>Fotocamera e schermo</td><td>Un’immagine fissa, con la domanda, all’IA che hai scelto. Se chiami AWY come assistente del telefono e chiedi di ciò che è mostrato, parte anche il testo di quella pagina, senza i campi password. AWY non conserva né l’una né l’altro.</td></tr>
     <tr><td>Ascoltare una registrazione</td><td>Una parte, a Google (Gemini).</td></tr>
     <tr><td>Riconoscere una canzone</td><td>Un breve estratto, ad AudD.</td></tr>
     <tr><td>“Dove sono?”</td><td>La tua posizione, all’IA che hai scelto e al servizio di indirizzi del telefono (di solito Google) per trovare l’indirizzo.</td></tr>
@@ -164,7 +164,7 @@
     <tr><td>Avvisare un telefono collegato</td><td>Il messaggio sigillato o un avviso “controlla la posta”, tramite Firebase Cloud Messaging di Google.</td></tr>
     <tr><td>App FX2 collegate</td><td>La tua richiesta, a quell’app (Events, Estate o Expense Manager). La risposta, che per Expense Manager comprende bollette e spese, va all’IA che hai scelto. Le modifiche attendono il tuo sì.</td></tr>
     <tr><td>Localizzatori GPS</td><td>Richieste al server Traccar che hai indicato.</td></tr>
-    <tr><td>Insegna ad AWY (versioni proprie di FX2)</td><td>La modifica che descrivi, a un progetto GitHub privato, dove Claude ci lavora.</td></tr>
+    <tr><td>Insegna ad AWY (solo telefoni configurati con il codice di FX2)</td><td>La modifica che descrivi, a un progetto GitHub privato, dove Claude ci lavora.</td></tr>
     <tr><td>Aggiornamenti e scaricamenti</td><td>Dati di connessione come l’indirizzo IP, a GitHub, Hugging Face o alphacephei.com (voce offline).</td></tr>
     <tr><td>Segnalare una risposta</td><td>La risposta che scegli, il motivo e la nota, il nome dell’IA e la versione di AWY, a FX2. Non i tuoi messaggi né il tuo nome.</td></tr>
     <tr><td>Segnalazione errori</td><td>Errori, impostazioni e modello del telefono, a chi decidi di inviarlo. Mai i tuoi messaggi.</td></tr>
@@ -172,7 +172,7 @@
   <h2>Permessi da conoscere meglio</h2>
   <ul>
     <li><strong>Ascolto in sottofondo.</strong> Se attivi la frase di attivazione, AWY ascolta sempre e la riconosce sul telefono. Nulla viene inviato prima che tu la dica. Android mostra una notifica mentre ascolta.</li>
-    <li><strong>Condivisione della posizione.</strong> Una persona collegata vede la tua posizione solo se glielo consenti: quando la chiede, regolarmente, o in diretta per un po’. I primi due casi possono funzionare con AWY chiuso, con il permesso di posizione in sottofondo di Android. Puoi disattivarla per ogni persona in qualsiasi momento.</li>
+    <li><strong>Condivisione della posizione.</strong> Una persona collegata vede la tua posizione solo se glielo consenti: quando la chiede, regolarmente, o in diretta per un po’. Nella versione scaricata, i primi due casi possono funzionare con AWY chiuso, con il permesso di posizione in sottofondo di Android. Puoi disattivarla per ogni persona in qualsiasi momento.</li>
     <li><strong>Accesso alle notifiche</strong> (versione scaricata). Android lo concede per tutte le notifiche, ma AWY guarda solo quelle di WhatsApp. I messaggi restano nella memoria temporanea del telefono, non su disco, e arrivano a un’IA solo quando ne chiedi.</li>
     <li><strong>Accessibilità</strong> (versione scaricata). Per usare altre app al posto tuo, AWY legge il testo sullo schermo e tocca i pulsanti. Quel testo va all’IA che hai scelto mentre svolge il compito. AWY non scrive password. Android mostra quando il servizio è attivo e puoi spegnerlo da lì.</li>
     <li><strong>Contatti.</strong> Si usano solo i contatti che corrispondono al nome richiesto. La rubrica non viene mai inviata.</li>
